@@ -1,0 +1,14 @@
+Blog « De fil en lien » (projet étudiant, campagne fictive imaginée pour innocent)
+
+Fichiers
+- index.html : le contenu de l'article (textes, liens, illustrations, petit script)
+- style.css  : la mise en page et les couleurs
+
+Dans VS Code
+1. Fichier > Ouvrir un dossier... et choisir ce dossier.
+2. Ouvrir index.html. Pour le voir : clic droit > Ouvrir avec Live Server
+   (extension « Live Server »), ou double-clic sur index.html dans le dossier.
+3. Les polices viennent de Google Fonts : il faut une connexion internet.
+
+À compléter
+- Remplacer [lien d'inscription à ajouter] dans index.html (étape 2 de la section « S'inscrire »).
