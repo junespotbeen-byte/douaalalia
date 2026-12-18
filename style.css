@@ -80,29 +80,28 @@ b{font-weight:700;color:var(--ink)}
 .toc a:hover{color:var(--red)}
 
 /* bouteilles pop-up de l'en-tête */
-.stage{position:relative;width:100%;max-width:540px;aspect-ratio:1.1/1;margin-inline:auto}
+.stage{position:relative;width:100%;max-width:460px;aspect-ratio:4/5;margin-inline:auto}
 .bt{position:absolute;aspect-ratio:100/270;transform-origin:50% 100%;transform:rotate(var(--r,0deg));filter:drop-shadow(0 10px 8px rgba(90,40,10,.22));animation:pop .95s cubic-bezier(.2,.9,.3,1.15) both}
 @keyframes pop{0%{transform:translateY(60px) scale(.82) rotate(var(--r,0deg));opacity:0}100%{transform:translateY(0) scale(1) rotate(var(--r,0deg));opacity:1}}
 .fr{position:absolute;filter:drop-shadow(0 6px 5px rgba(90,40,10,.18))}
 .sticker{position:absolute;display:grid;place-items:center;text-align:center;border-radius:50%;background:var(--yellow);font:600 clamp(12px,1.5vw,15px)/1.15 var(--serif);transform:rotate(-10deg);z-index:3;box-shadow:0 4px 0 rgba(90,50,10,.18)}
-.frame{position:absolute;left:0;right:0;top:46%;bottom:4%;border-radius:26px;overflow:hidden;background:linear-gradient(#8FC9EE 0%,#CDE8F6 62%,#E6F2D2 100%);box-shadow:0 14px 30px rgba(60,80,30,.22)}
-.frame svg{position:absolute;inset:0;width:100%;height:100%}
-.frame.front{z-index:3;pointer-events:none;background:none;box-shadow:none}
-.stage .bt{bottom:12%;z-index:2}
-.b1{left:5%;height:48%;--r:-6deg;animation-delay:.1s}
-.b2{left:23%;height:54%;--r:4deg;animation-delay:.22s}
-.b3{left:41%;height:60%;--r:0deg;animation-delay:.34s}
-.b4{left:60%;height:53%;--r:-4deg;animation-delay:.46s}
-.b5{left:78%;height:47%;--r:6deg;animation-delay:.58s}
-.fr.s1{left:0;top:4%;width:16%;z-index:4}
-.fr.r1{right:24%;top:4%;width:13%;z-index:4}
-.sticker{right:1%;top:10%;width:21%;aspect-ratio:1;z-index:4}
+.frame{position:absolute;inset:0 0 4%;border-radius:26px;overflow:hidden;box-shadow:0 14px 30px rgba(90,60,30,.22)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.stage .bt{bottom:0;z-index:2}
+.b1{left:5%;height:26%;--r:-6deg;animation-delay:.1s}
+.b2{left:23%;height:29%;--r:4deg;animation-delay:.22s}
+.b3{left:41%;height:32%;--r:0deg;animation-delay:.34s}
+.b4{left:60%;height:29%;--r:-4deg;animation-delay:.46s}
+.b5{left:78%;height:26%;--r:6deg;animation-delay:.58s}
+.fr.s1{left:-5%;top:-4%;width:15%;z-index:4}
+.fr.r1{left:-4%;bottom:27%;width:12%;z-index:4}
+.sticker{right:-4%;top:-6%;width:22%;aspect-ratio:1;z-index:4}
 @media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:34px}.stage{max-width:400px}.hero{padding:40px 0 44px}}
 
 /* colonne de lecture : texte étroit au centre, blocs visuels en pleine largeur */
 section.part{display:grid;grid-template-columns:1fr min(var(--read),100%) 1fr;padding:84px 0 6px;scroll-margin-top:60px}
 section.part>*{grid-column:2;min-width:0}
-section.part>:is(.keys,.stats,.vs,.tl,.flyers,.gal,.fun,.proofs,.pers,.final){grid-column:1/-1;width:100%}
+section.part>:is(.photo-large,.keys,.stats,.vs,.tl,.flyers,.gal,.fun,.proofs,.pers,.final){grid-column:1/-1;width:100%}
 main{counter-reset:sec;overflow-x:clip}
 .tagline{display:flex;align-items:center;gap:12px;font:700 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin:0 0 18px}
 .tagline:not(.nonum)::before{counter-increment:sec;content:counter(sec,decimal-leading-zero);font:600 17px/1 var(--serif);letter-spacing:0;color:var(--orange);padding-right:12px;border-right:2px solid var(--line)}
@@ -154,6 +153,11 @@ h3{font-size:21px;margin:0 0 8px;letter-spacing:-.01em}
 .vs div:nth-child(2) h3{color:var(--berry)}
 .vs p{margin:0;font-size:17px;line-height:1.5}
 @media (max-width:620px){.vs{grid-template-columns:1fr}.vs div+div{border-left:0;border-top:1px solid var(--line)}}
+
+/* grande photo */
+.photo-large{margin:0 0 26px}
+.photo-large img{width:100%;aspect-ratio:2.3/1;object-fit:cover;object-position:50% 62%;border-radius:24px;box-shadow:0 14px 30px rgba(90,60,30,.16)}
+@media (max-width:700px){.photo-large img{aspect-ratio:3/2}}
 
 /* chronologie */
 .tl{list-style:none;margin:6px 0 38px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:22px;position:relative}
